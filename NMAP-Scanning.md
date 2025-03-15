@@ -9,5 +9,8 @@ The NMAP scanning functionality of the Network Monitoring Utility provides a use
 **Completed NMAP Scan**
 <img width="1123" alt="nmap_completed_scan" src="https://github.com/user-attachments/assets/78ef406c-88ac-471c-934c-e5157f57b89d" />
 
+**NMAP Results Host View**
+<img width="1127" alt="host_detail_view" src="https://github.com/user-attachments/assets/008bdc3b-4835-4b54-9f6e-b4cd35547694" />
+
 **NMAP Scan History**
 <img width="1127" alt="nmap_scan_history" src="https://github.com/user-attachments/assets/3469680b-15e2-44ce-b991-c23991754ac3" />
